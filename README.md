@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Selam%2C+ben+Ensar.;Yaz%C4%B1l%C4%B1m+%C3%96%C4%9Frencisi;Siber+G%C3%BCvenli%C4%9Fe+ilgiliyim." alt="Yazı" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Selam%2C+ben+Enous.;Yaz%C4%B1l%C4%B1m+projeleri+geli%C5%9Ftiriyorum;Siber+G%C3%BCvenli%C4%9Fe+ilgiliyim." alt="Yazı" />
 </div>
 
 <br/>
@@ -15,7 +15,7 @@
     <td width="50%" valign="top">
       <h3>👨‍💻 Ben Kimim?</h3>
       <blockquote>
-        Selam, ben Ensar. Vibe coding tarzında takılan ve kendi çapında bir şeyler üretmeyi seven bir lise öğrencisiyim. Kendi halimde kod yazıp, günlük işlerimi kolaylaştıracak ufak araçlar yapmaktan keyif alıyorum.
+        Selam, ben Enous. Vibe coding tarzında kendi çapımda projeler geliştiriyorum. Kendi halimde kod yazıp, günlük işlerimi kolaylaştıracak ufak araçlar yapmaktan keyif alıyorum.
         <br/><br/>
         Şu sıralar siber güvenlik alanına da merak sardım, o tarafta da kendimi geliştirmeye çalışıyorum.
       </blockquote>
