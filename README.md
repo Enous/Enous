@@ -1,17 +1,24 @@
-# Enous
+<img src="./assets/enous.webp" width="100%" alt="Enous" />
 
-[Türkçe](#türkçe) · [English](#english)
+## Selam, ben Enous.
 
-## Türkçe
+Kendi bilgisayarımda sık tekrarladığım işleri küçük masaüstü uygulamalarına dönüştürüyorum. En çok **Python**, **JavaScript** ve **Electron** kullanıyorum.
 
-Selam, ben **Enous**. GitHub depolarını ve günlük dosyaları düzenlemeyi kolaylaştıran masaüstü araçları geliştiriyorum. Projelerimde ağırlıklı olarak Python, JavaScript ve Electron kullanıyorum.
+| Proje | Ne işe yarıyor? |
+| :--- | :--- |
+| **[EnpaiManage](https://github.com/Enous/GithubRepo)** · Python | GitHub bağlantılarını topluca klonla, depolarını tek listede ara ve seçtiğin projeyi VS Code’da aç. |
+| **[Enpai-Analiz](https://github.com/Enous/Enpai-Analiz)** · Electron | Dağınık bir klasörü türlerine göre önizle. Dosyaları kopyalamaya veya taşımaya sen karar ver. |
 
-- **[EnpaiManage](https://github.com/Enous/GithubRepo)**: GitHub depolarını klonlayan, kategorilere ayıran ve tek listeden yönetmeyi sağlayan MIT lisanslı Windows uygulaması. [Güncelleme ve Windows testleri](https://github.com/Enous/GithubRepo/pull/1)
-- **[Enpai-Analiz](https://github.com/Enous/Enpai-Analiz)**: Dosyaları türüne göre düzenleyen, kopyalama ve taşıma seçenekleri sunan Electron uygulaması.
+[Enpai-Analiz demosu](https://github.com/Enous/Enpai-Analiz/blob/main/kucukvideo.mp4) &nbsp;·&nbsp; [EnpaiManage geliştirme çalışması](https://github.com/Enous/GithubRepo/pull/1)
 
-## English
+<details>
+<summary><b>English</b></summary>
 
-Hi, I’m **Enous**. I build desktop tools for organizing GitHub repositories and everyday files, mainly with Python, JavaScript, and Electron.
+### Hi, I’m Enous.
 
-- **[EnpaiManage](https://github.com/Enous/GithubRepo)**: An MIT-licensed Windows app to clone, categorize, and manage GitHub repositories in one collection. [Update and Windows checks](https://github.com/Enous/GithubRepo/pull/1)
-- **[Enpai-Analiz](https://github.com/Enous/Enpai-Analiz)**: An Electron app that sorts files by type and lets you copy or move them.
+I build desktop apps for tasks I keep repeating on my own computer. I work mostly with Python, JavaScript and Electron.
+
+- **[EnpaiManage](https://github.com/Enous/GithubRepo)** lets you clone a batch of GitHub repositories, search your collection and open a project in VS Code.
+- **[Enpai-Analiz](https://github.com/Enous/Enpai-Analiz)** previews how a folder will look when sorted by file type. You choose whether to copy or move the files.
+
+</details>
